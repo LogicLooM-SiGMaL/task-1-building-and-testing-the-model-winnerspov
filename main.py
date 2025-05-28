@@ -125,5 +125,5 @@ submission = pd.DataFrame({
     'hazard': pred_labels
 })
 
-submission.to_csv('submission4.csv', index=False)
+submission.to_csv('preds.csv', index=False)
 print("Submission file 'submission.csv' created successfully.")
